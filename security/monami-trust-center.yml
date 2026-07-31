@@ -1,0 +1,23 @@
+generated: '2026-07-20'
+method: searched
+source: https://monami.io/privacy-policy (footer compliance badges) + https://trust.monami.io
+probe: true
+url: https://trust.monami.io
+certifications:
+- SOC 2 Type II
+- HIPAA
+frameworks_referenced:
+- GDPR
+- COPPA
+notes: >-
+  Mon Ami operates a SafeBase-style trust center at trust.monami.io (JS-rendered;
+  document library not machine-extractable). SOC 2 Type II and HIPAA compliance are
+  published as badges in the footer of the company privacy policy. GDPR and COPPA are
+  referenced as regulatory frameworks the company addresses. Certifications recorded
+  from the provider's own published pages; no certificate documents were fetched.
+evidence:
+- source: https://monami.io/privacy-policy
+  keywords: [soc 2 type ii, hipaa, gdpr, coppa]
+  kind: compliance-badges
+- source: https://trust.monami.io
+  kind: trust-center

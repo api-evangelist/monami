@@ -1,7 +1,28 @@
 aid: monami
-name: Monami
-description: Monami is a company surfaced as a portfolio company of felicis and added to the API Evangelist
-  network as a stub for enrichment. This profile is a lead awaiting the enrichment pipeline.
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/monami.png
+name: Mon Ami
+description: >-
+  Mon Ami is a modern data management platform built for aging and disability services
+  providers. It unifies case management, billing and claims, information and assistance
+  (resource directory and intake), enhanced assessments, Older Americans Act reporting
+  (OAAPS), long-term care ombudsman workflows, a provider portal, and Medicaid administrative
+  claiming in one connected system. Mon Ami serves state units on aging, area agencies on
+  aging, intellectual and developmental disabilities programs, Medicaid HCBS providers, and
+  ombudsman programs, helping them reduce administrative burden while improving outcome
+  documentation and compliance reporting. The platform references HL7/FHIR interoperability
+  with EHRs, managed care organizations, and state systems. Mon Ami is a Felicis portfolio
+  company; it does not publish a public developer API or developer portal at this time.
 url: https://raw.githubusercontent.com/api-evangelist/monami/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -11,9 +32,18 @@ x-tier: stub
 x-tier-reason: portfolio-lead
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-20'
 tags:
 - Company
+- Aging Services
+- Disability Services
+- Case Management
+- Healthcare
+- Government
+- Medicaid
+- HCBS
+- Ombudsman
+- FHIR
 apis: []
 maintainers:
 - FN: Kin Lane
@@ -23,3 +53,23 @@ maintainers:
 common:
 - type: Website
   url: https://monami.io
+- type: Login
+  url: https://app.monami.io/users/sign_in
+- type: PrivacyPolicy
+  url: https://monami.io/privacy-policy
+- type: TermsOfService
+  url: https://monami.io/terms-of-use
+- type: TrustCenter
+  url: https://trust.monami.io
+- type: Compliance
+  url: https://trust.monami.io
+- type: DomainSecurity
+  url: security/monami-domain-security.yml
+- type: TrustCenter
+  name: Mon Ami Trust Center artifact
+  url: security/monami-trust-center.yml
+x-enrichment:
+  date: '2026-07-20'
+  status: enriched
+  artifacts_added: 2
+  pass: local-v1
